@@ -1,0 +1,1 @@
+Upload the contents of this folder to the ROOT of your GitHub repository. Keep index.html, app.js, styles.css, apps.json, and downloads/. GitHub Pages does not run the Node backend. Real login/protected downloads need a separately hosted backend.

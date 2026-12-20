@@ -1,0 +1,198 @@
+[
+  {
+    "name": "MIREVIX Web",
+    "division": "MIREVIX Digital",
+    "zip": "downloads/mirevix-web.zip",
+    "slug": "mirevix-web",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Cloud",
+    "division": "MIREVIX Digital",
+    "zip": "downloads/mirevix-cloud.zip",
+    "slug": "mirevix-cloud",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Commerce",
+    "division": "MIREVIX Digital",
+    "zip": "downloads/mirevix-commerce.zip",
+    "slug": "mirevix-commerce",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Connect",
+    "division": "MIREVIX Digital",
+    "zip": "downloads/mirevix-connect.zip",
+    "slug": "mirevix-connect",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Domains",
+    "division": "MIREVIX Digital",
+    "zip": "downloads/mirevix-domains.zip",
+    "slug": "mirevix-domains",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Studio",
+    "division": "MIREVIX Digital",
+    "zip": "downloads/mirevix-studio.zip",
+    "slug": "mirevix-studio",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Learn",
+    "division": "MIREVIX Digital",
+    "zip": "downloads/mirevix-learn.zip",
+    "slug": "mirevix-learn",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Design",
+    "division": "MIREVIX Creative",
+    "zip": "downloads/mirevix-design.zip",
+    "slug": "mirevix-design",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Motion",
+    "division": "MIREVIX Creative",
+    "zip": "downloads/mirevix-motion.zip",
+    "slug": "mirevix-motion",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Media",
+    "division": "MIREVIX Creative",
+    "zip": "downloads/mirevix-media.zip",
+    "slug": "mirevix-media",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Identity",
+    "division": "MIREVIX Creative",
+    "zip": "downloads/mirevix-identity.zip",
+    "slug": "mirevix-identity",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX 3D",
+    "division": "MIREVIX Creative",
+    "zip": "downloads/mirevix-3d.zip",
+    "slug": "mirevix-3d",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Marketing",
+    "division": "MIREVIX Creative",
+    "zip": "downloads/mirevix-marketing.zip",
+    "slug": "mirevix-marketing",
+    "isAI": false
+  },
+  {
+    "name": "AI MIREVIX",
+    "division": "MIREVIX Technologies",
+    "zip": "downloads/ai-mirevix.zip",
+    "slug": "ai-mirevix",
+    "isAI": true
+  },
+  {
+    "name": "MIREVIX Apps",
+    "division": "MIREVIX Technologies",
+    "zip": "downloads/mirevix-apps.zip",
+    "slug": "mirevix-apps",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Systems",
+    "division": "MIREVIX Technologies",
+    "zip": "downloads/mirevix-systems.zip",
+    "slug": "mirevix-systems",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Automation",
+    "division": "MIREVIX Technologies",
+    "zip": "downloads/mirevix-automation.zip",
+    "slug": "mirevix-automation",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Security",
+    "division": "MIREVIX Technologies",
+    "zip": "downloads/mirevix-security.zip",
+    "slug": "mirevix-security",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Data",
+    "division": "MIREVIX Technologies",
+    "zip": "downloads/mirevix-data.zip",
+    "slug": "mirevix-data",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Developer",
+    "division": "MIREVIX Technologies",
+    "zip": "downloads/mirevix-developer.zip",
+    "slug": "mirevix-developer",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Robotics",
+    "division": "MIREVIX Technologies",
+    "zip": "downloads/mirevix-robotics.zip",
+    "slug": "mirevix-robotics",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Labs",
+    "division": "MIREVIX Innovation",
+    "zip": "downloads/mirevix-labs.zip",
+    "slug": "mirevix-labs",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Research",
+    "division": "MIREVIX Innovation",
+    "zip": "downloads/mirevix-research.zip",
+    "slug": "mirevix-research",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Future",
+    "division": "MIREVIX Innovation",
+    "zip": "downloads/mirevix-future.zip",
+    "slug": "mirevix-future",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Ventures",
+    "division": "MIREVIX Innovation",
+    "zip": "downloads/mirevix-ventures.zip",
+    "slug": "mirevix-ventures",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Space",
+    "division": "MIREVIX Innovation",
+    "zip": "downloads/mirevix-space.zip",
+    "slug": "mirevix-space",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Academy",
+    "division": "MIREVIX Innovation",
+    "zip": "downloads/mirevix-academy.zip",
+    "slug": "mirevix-academy",
+    "isAI": false
+  },
+  {
+    "name": "MIREVIX Intelligence",
+    "division": "MIREVIX Innovation",
+    "zip": "downloads/mirevix-intelligence.zip",
+    "slug": "mirevix-intelligence",
+    "isAI": false
+  }
+]
