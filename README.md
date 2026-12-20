@@ -33,3 +33,7 @@ Check the current GitHub account age and terms before creating an account. Do no
 ## Customising
 Edit the text in `index.html`. Change colours in the `:root` block at the top of `styles.css`.
 The website uses Google Fonts when online and falls back to system sans-serif fonts if unavailable.
+
+
+## New portfolio concept: NEXORA
+A fictional technology-company website concept is included at `projects/nexora/`. Open `projects/nexora/index.html` locally, or visit `/projects/nexora/` after publishing the updated repository. It is clearly labelled as fictional concept work.
